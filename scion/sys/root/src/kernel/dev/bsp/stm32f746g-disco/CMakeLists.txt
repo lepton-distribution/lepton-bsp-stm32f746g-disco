@@ -22,6 +22,6 @@ set(LEPTON_BOARD_SERIAL_PORT "" CACHE STRING
 # test n'est pas créé
 set(LEPTON_NET_TEST_GUEST_IP 192.168.2.5)
 set(LEPTON_NET_TEST_FTP_FILE /usr/etc/.boot)
-set(LEPTON_NET_TEST_FTP_REFERENCE sys/user/tauon-basic/etc/stm32f746g-disco/.boot)
+set(LEPTON_NET_TEST_FTP_REFERENCE sys/user/lepton-basic/etc/stm32f746g-disco/.boot)
 set(LEPTON_NET_TEST_HOST_IP "" CACHE STRING
     "Adresse de l'hôte sur le lien Ethernet de la carte : active le test réseau sur carte")

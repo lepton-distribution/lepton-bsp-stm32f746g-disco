@@ -1,7 +1,7 @@
 {
   "nom": "stm32f746g-disco",
   "type": "bsp",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Carte STM32F746G-DISCO (STM32F746NG, Cortex-M7 r0p1, FPU simple précision) : HSE 25 MHz, PLL 216 MHz, caches ; USART1 console ttys1 (ST-LINK), Ethernet RMII + PHY LAN8742A eth0 (lwIP).",
   "destination": "kernel/dev/bsp/stm32f746g-disco",
   "bibliotheque": "bsp",
@@ -16,6 +16,9 @@
   ],
   "openocd": [
     "debug/openocd-stm32f746g-disco.cfg"
+  ],
+  "openocd_cible": [
+    "debug/openocd-stm32f746g-disco-cible.cfg"
   ],
   "sonde": "stlink",
   "svd": {
